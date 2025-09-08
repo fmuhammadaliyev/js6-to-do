@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo LIst</title>
+    <link rel="stylesheet" href="./css/output.css" />
+  </head>
+  <body class="flex flex-col items-center">
+    <ul id="todosContainer"></ul>
+    <div class="flex items-center gap-[10px] mt-[50px]">
+      <div class="flex flex-col gap-[10px] items-center">
+        <input
+          type="text"
+          id="inputAdd"
+          class="w-[140px] ml-[20px] mt-[20px] rounded-[4px]"
+        />
+        <span
+          id="errorTextInput"
+          class="text-[10px] ml-[20px] text-[red]"
+        ></span>
+      </div>
+      <button
+        type="button"
+        id="add"
+        class="text-white bg-blue-700 ml-[20px] mt-[20px] cursor-pointer hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800"
+      >
+        Add
+      </button>
+    </div>
+
+    <script src="./node_modules/flowbite/dist/flowbite.min.js"></script>
+    <script src="./js/app.js" type="module"></script>
+  </body>
+</html>
